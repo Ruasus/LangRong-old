@@ -1,0 +1,15 @@
+force_request: false
+
+hash: SHA-256
+
+timeout: 180
+
+kick:
+  enable: true
+  max_attempts: 5
+  tempban_instead: false
+  tempban_duration: 60
+  tempban_duration_multiplier: 2
+
+cache_timeout:
+  password: 300

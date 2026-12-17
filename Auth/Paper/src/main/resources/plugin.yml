@@ -1,0 +1,24 @@
+author: Ruasus
+
+name: ${name}
+version: ${version}
+api-version: ${paper_version}
+main: ${main}
+
+depend:
+  - LRCore
+
+commands:
+  changepassword:
+    aliases:
+      - "changepass"
+      - "cp"
+  login:
+    aliases:
+      - "l"
+  logout: {}
+  lrauthpaper: {}
+  unregister: {}
+  register:
+    aliases:
+      - "reg"

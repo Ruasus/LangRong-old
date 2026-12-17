@@ -1,0 +1,37 @@
+[versions]
+paper = "+"
+velocity = "+"
+bungee = "+"
+log4j = "+"
+adventure = "+"
+caffeine = "+"
+gson = "+"
+netty = "+"
+mariadb = "+"
+hikari = "+"
+placeholderapi = "+"
+luckperms = "+"
+skinsrestorer = "+"
+bcrypt = "+"
+jda = "+"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+velocity-api = { module = "com.velocitypowered:velocity-api", version.ref = "velocity" }
+bungee-api = { module = "net.md-5:bungeecord-api", version.ref = "bungee" }
+
+log4j-core = { module = "org.apache.logging.log4j:log4j-core", version.ref = "log4j" }
+adventure-minimessage = { module = "net.kyori:adventure-text-minimessage", version.ref = "adventure" }
+
+caffeine = { module = "com.github.ben-manes.caffeine:caffeine", version.ref = "caffeine" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+netty-all = { module = "io.netty:netty-all", version.ref = "netty" }
+mariadb = { module = "org.mariadb.jdbc:mariadb-java-client", version.ref = "mariadb" }
+hikari = { module = "com.zaxxer:HikariCP", version.ref = "hikari" }
+
+placeholderapi = { module = "me.clip:placeholderapi", version.ref = "placeholderapi" }
+luckperms-api = { module = "net.luckperms:api", version.ref = "luckperms" }
+skinsrestorer-api = { module = "net.skinsrestorer:skinsrestorer-api", version.ref = "skinsrestorer" }
+
+bcrypt = { module = "at.favre.lib:bcrypt", version.ref = "bcrypt" }
+jda = { module = "net.dv8tion:JDA", version.ref = "jda" }

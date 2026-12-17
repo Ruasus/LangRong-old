@@ -1,0 +1,12 @@
+author: Ruasus
+
+name: ${name}
+version: ${version}
+api-version: ${paper_version}
+main: ${main}
+
+depend:
+  - LRCore
+
+commands:
+  lrshieldpaper: {}
